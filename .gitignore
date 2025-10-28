@@ -1,0 +1,5 @@
+node_modules/
+.env
+weather-bot/.env
+dist/
+*.log
